@@ -1,0 +1,26 @@
+TN:
+SF:/home/bee/Documents/Web dev/Learn Tap/lib/change-calculator.js
+FN:1,calculateChange
+FNF:1
+FNH:1
+FNDA:4,calculateChange
+DA:1,1
+DA:3,4
+DA:4,4
+DA:5,4
+DA:6,4
+DA:8,4
+DA:9,48
+DA:11,48
+DA:12,22
+DA:14,22
+DA:15,23
+DA:16,23
+DA:20,4
+LF:13
+LH:13
+BRDA:11,1,0,22
+BRDA:11,1,1,26
+BRF:2
+BRH:2
+end_of_record
