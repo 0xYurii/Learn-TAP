@@ -1,0 +1,6 @@
+# Ignore editor and OS files
+.DS_Store
+.vscode/
+
+# Ignore any log files
+*.log
